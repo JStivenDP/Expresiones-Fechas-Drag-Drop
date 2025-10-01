@@ -1,0 +1,76 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #222;
+  margin: 16px;
+  padding: 0;
+}
+
+h2 {
+  margin: 0 0 12px 0;
+}
+
+.controls {
+  margin-bottom: 12px;
+}
+
+.controls input[type="text"] {
+  padding: 6px;
+  width: 220px;
+  margin-right: 8px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+.controls select, .controls button {
+  padding: 6px;
+  margin-right: 8px;
+  border-radius: 4px;
+  border: 1px solid #aaa;
+  background: #f0f0f0;
+  cursor: pointer;
+}
+
+.board {
+  display: flex;
+  gap: 18px;
+}
+
+.column {
+  width: 280px;
+}
+
+.column h3 {
+  text-align: center;
+  margin: 0 0 8px 0;
+}
+
+.dropzone {
+  min-height: 360px;
+  padding: 12px;
+  border: 2px dashed #7a7a7a;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.task {
+  background: #ff7f7f;
+  color: #fff;
+  padding: 8px 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  cursor: move;
+  user-select: none;
+  text-align: center;
+  font-weight: 600;
+}
+
+.dropzone.drag-over {
+  background: #fff4f4;
+  border-color: #ff6b6b;
+}
+
+.task.dragging {
+  opacity: 0.5;
+  transform: scale(0.98);
+}

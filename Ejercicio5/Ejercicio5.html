@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ejercicio 5 - Tablero Kanban</title>
+  <link rel="stylesheet" href="styles5.css">
+</head>
+<body>
+  <h2>Ejercicio 5 — Tablero Kanban básico</h2>
+
+  <div class="controls">
+    <input id="new-task-text" type="text" placeholder="Nueva tarea (ej: Hacer pruebas)" />
+    <select id="new-task-column">
+      <option value="todo">Por hacer</option>
+      <option value="doing">En progreso</option>
+      <option value="done">Hecho</option>
+    </select>
+    <button id="add-task-btn">Agregar tarea</button>
+  </div>
+
+  <div class="board">
+    <div class="column" data-column="todo">
+      <h3>Por hacer</h3>
+      <div class="dropzone" id="todo">
+        <div class="task" draggable="true" data-id="t1">Tarea 2</div>
+        <div class="task" draggable="true" data-id="t2">Tarea 3</div>
+      </div>
+    </div>
+
+    <div class="column" data-column="doing">
+      <h3>En progreso</h3>
+      <div class="dropzone" id="doing">
+        <div class="task" draggable="true" data-id="t3">Tarea 1</div>
+      </div>
+    </div>
+
+    <div class="column" data-column="done">
+      <h3>Hecho</h3>
+      <div class="dropzone" id="done">
+      </div>
+    </div>
+  </div>
+
+  <script src="app5.js"></script>
+</body>
+</html>
